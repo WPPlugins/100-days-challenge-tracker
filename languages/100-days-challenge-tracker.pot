@@ -1,0 +1,1755 @@
+# Copyright (C) 2026 Owadud Bhuiyan
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: 100 Days Challenge Tracker 1.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/100-days-challenge-tracker\n"
+"POT-Creation-Date: 2026-10-20 10:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: 100-days-challenge-tracker\n"
+
+#: admin/class-admin.php:43 admin/js/app.js:78
+msgid "Dashboard"
+msgstr ""
+
+#: admin/class-admin.php:44 admin/js/app.js:78 admin/js/app.js:165
+#: admin/js/app.js:303 admin/js/app.js:678
+msgid "Today"
+msgstr ""
+
+#: admin/class-admin.php:45 admin/js/app.js:79 admin/js/app.js:286
+#: admin/js/app.js:300
+msgid "My Goals"
+msgstr ""
+
+#: admin/class-admin.php:46 admin/js/app.js:79 admin/js/app.js:166
+msgid "Progress"
+msgstr ""
+
+#: admin/class-admin.php:47 admin/js/app.js:80 admin/js/app.js:359
+msgid "Achievements"
+msgstr ""
+
+#: admin/class-admin.php:48 admin/js/app.js:80 admin/js/app.js:379
+msgid "Settings"
+msgstr ""
+
+#: admin/class-admin.php:50 admin/class-admin.php:84
+msgid "100 Days Challenge"
+msgstr ""
+
+#: admin/class-admin.php:86
+msgid "Please turn on JavaScript to use your 100 Days Challenge."
+msgstr ""
+
+#: admin/class-admin.php:87 admin/js/app.js:1082
+msgid "Loading your challenge…"
+msgstr ""
+
+#: includes/class-engine.php:353
+msgid "First step"
+msgstr ""
+
+#: includes/class-engine.php:353
+msgid "Complete your first goal."
+msgstr ""
+
+#: includes/class-engine.php:354
+msgid "3-day streak"
+msgstr ""
+
+#: includes/class-engine.php:354
+msgid "Finish every goal 3 days in a row."
+msgstr ""
+
+#: includes/class-engine.php:355
+msgid "One full week"
+msgstr ""
+
+#: includes/class-engine.php:355
+msgid "Finish every goal 7 days in a row."
+msgstr ""
+
+#: includes/class-engine.php:356
+msgid "Two weeks strong"
+msgstr ""
+
+#: includes/class-engine.php:356
+msgid "Finish every goal 14 days in a row."
+msgstr ""
+
+#: includes/class-engine.php:357
+msgid "30-day streak"
+msgstr ""
+
+#: includes/class-engine.php:357
+msgid "Finish every goal 30 days in a row."
+msgstr ""
+
+#: includes/class-engine.php:358
+msgid "Perfect day"
+msgstr ""
+
+#: includes/class-engine.php:358
+msgid "Finish all goals in a single day."
+msgstr ""
+
+#: includes/class-engine.php:359
+msgid "10 perfect days"
+msgstr ""
+
+#: includes/class-engine.php:359
+msgid "Have 10 days where every goal is done."
+msgstr ""
+
+#: includes/class-engine.php:360
+msgid "50 perfect days"
+msgstr ""
+
+#: includes/class-engine.php:360
+msgid "Have 50 days where every goal is done."
+msgstr ""
+
+#: includes/class-engine.php:361
+msgid "50 goals done"
+msgstr ""
+
+#: includes/class-engine.php:361
+msgid "Tick off 50 goals in total."
+msgstr ""
+
+#: includes/class-engine.php:362
+msgid "200 goals done"
+msgstr ""
+
+#: includes/class-engine.php:362
+msgid "Tick off 200 goals in total."
+msgstr ""
+
+#: includes/class-engine.php:363
+msgid "Halfway there"
+msgstr ""
+
+#: includes/class-engine.php:363
+msgid "Reach the middle of your challenge."
+msgstr ""
+
+#: includes/class-engine.php:364
+msgid "Challenge complete"
+msgstr ""
+
+#: includes/class-engine.php:364
+msgid "Reach the last day."
+msgstr ""
+
+#: includes/class-engine.php:385
+msgid "Started the challenge"
+msgstr ""
+
+#: includes/class-engine.php:386
+msgid "First 7-day streak"
+msgstr ""
+
+#: includes/class-engine.php:387
+msgid "Quarter completed"
+msgstr ""
+
+#: includes/class-engine.php:388
+msgid "Halfway!"
+msgstr ""
+
+#: includes/class-engine.php:389
+msgid "Almost there!"
+msgstr ""
+
+#: includes/class-engine.php:390
+msgid "Final stretch"
+msgstr ""
+
+#: includes/class-engine.php:391
+msgid "Completed!"
+msgstr ""
+
+#: includes/class-privacy.php:34 includes/class-privacy.php:50
+#: includes/class-privacy.php:63
+msgid "100 Days Challenge Tracker"
+msgstr ""
+
+#: includes/class-privacy.php:37
+msgid "This plugin stores each user's challenge (name, start date), goals and daily check-ins in the site database. Nothing is sent to third parties. If the site owner turns on the optional public progress page, the challenge name, day count, streak and the parts chosen in the settings are visible to visitors. The share buttons are plain links: a social network only receives information when a visitor clicks one."
+msgstr ""
+
+#: includes/class-privacy.php:84
+msgid "Challenge"
+msgstr ""
+
+#: includes/class-privacy.php:88
+msgid "Name"
+msgstr ""
+
+#: includes/class-privacy.php:92 admin/js/app.js:381
+msgid "Start date"
+msgstr ""
+
+#: includes/class-privacy.php:96 admin/js/app.js:382
+msgid "Duration (days)"
+msgstr ""
+
+#: includes/class-privacy.php:105 public/class-frontend.php:764
+#: admin/js/app.js:151
+msgid "Goals"
+msgstr ""
+
+#: includes/class-privacy.php:109 includes/class-privacy.php:126
+#: includes/class-privacy.php:151
+msgid "Goal"
+msgstr ""
+
+#: includes/class-privacy.php:113
+msgid "How often"
+msgstr ""
+
+#: includes/class-privacy.php:122 public/class-frontend.php:804
+msgid "Penalties"
+msgstr ""
+
+#: includes/class-privacy.php:130
+msgid "Missed on day"
+msgstr ""
+
+#: includes/class-privacy.php:134
+msgid "Rule"
+msgstr ""
+
+#: includes/class-privacy.php:138
+msgid "Status"
+msgstr ""
+
+#: includes/class-privacy.php:147
+msgid "Daily check-ins"
+msgstr ""
+
+#: includes/class-privacy.php:155
+msgid "Day"
+msgstr ""
+
+#: includes/class-privacy.php:159
+msgid "Result"
+msgstr ""
+
+#: includes/class-privacy.php:163
+msgid "Detail"
+msgstr ""
+
+#. translators: %d: number of goals left today
+#: includes/class-reminders.php:62
+#, php-format
+msgid "You have %d goal waiting for you today."
+msgid_plural "You have %d goals waiting for you today."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: streak length in days
+#: includes/class-reminders.php:65
+#, php-format
+msgid "🔥 Your streak is %d day. Keep it alive!"
+msgid_plural "🔥 Your streak is %d days. Keep it alive!"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-reminders.php:68
+msgid "☀️ Time for your 100 Days Challenge"
+msgstr ""
+
+#: includes/class-rest.php:101 admin/js/app.js:59 admin/js/app.js:413
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/class-rest.php:144 admin/js/app.js:916
+msgid "Please give your challenge a name."
+msgstr ""
+
+#: includes/class-rest.php:147 admin/js/app.js:917
+msgid "Please choose a start date."
+msgstr ""
+
+#: includes/class-rest.php:167 includes/class-rest.php:259
+#: includes/class-rest.php:269
+msgid "Please create a challenge first."
+msgstr ""
+
+#: includes/class-rest.php:174
+msgid "Please check the name and the start date."
+msgstr ""
+
+#: includes/class-rest.php:192 admin/js/app.js:632
+msgid "Please tell us what you want to achieve."
+msgstr ""
+
+#: includes/class-rest.php:225
+msgid "Please add at least two choices, for example: Home workout, Gym."
+msgstr ""
+
+#: includes/class-rest.php:230
+msgid "Which one?"
+msgstr ""
+
+#: includes/class-rest.php:230
+msgid "Note"
+msgstr ""
+
+#: includes/class-rest.php:283 includes/class-rest.php:319
+#: includes/class-rest.php:390
+msgid "We could not find that goal."
+msgstr ""
+
+#: includes/class-rest.php:325 includes/class-rest.php:394
+msgid "That day is not part of your challenge."
+msgstr ""
+
+#: includes/class-rest.php:328
+msgid "That day has not happened yet. 🌱"
+msgstr ""
+
+#. translators: %s: goal title
+#: includes/class-rest.php:349
+#, php-format
+msgid "Your %s goal doubles next time."
+msgstr ""
+
+#: includes/class-rest.php:351
+msgid "Do your penalty."
+msgstr ""
+
+#: public/class-frontend.php:93
+msgid "Please choose which page should show your challenge."
+msgstr ""
+
+#: public/class-frontend.php:109
+msgid "Email"
+msgstr ""
+
+#: public/class-frontend.php:110
+msgid "Copy link"
+msgstr ""
+
+#: public/class-frontend.php:169
+msgid "(no title)"
+msgstr ""
+
+#: public/class-frontend.php:359
+msgid "👀 Only you can see this. Sharing is turned off — turn it on in 100 Days Challenge → Settings."
+msgstr ""
+
+#. translators: 1: challenge name, 2: days until start
+#: public/class-frontend.php:407
+#, php-format
+msgid "🎯 My %1$s challenge starts in %2$d day!"
+msgid_plural "🎯 My %1$s challenge starts in %2$d days!"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: challenge name, 2: number of days
+#: public/class-frontend.php:410
+#, php-format
+msgid "🏆 I completed my %1$s challenge — %2$d days!"
+msgstr ""
+
+#. translators: 1: challenge name, 2: current day, 3: total days, 4: percent
+#: public/class-frontend.php:413
+#, php-format
+msgid "🎯 %1$s — Day %2$d of %3$d (%4$d%% complete)"
+msgstr ""
+
+#. translators: %d: streak in days
+#. translators: %d: streak length in days
+#: public/class-frontend.php:416 public/class-frontend.php:705
+#: public/class-frontend.php:769 admin/js/app.js:147
+#, javascript-format, php-format
+msgid "%d-day streak"
+msgstr ""
+
+#. translators: 1: perfect days, 2: completion rate
+#: public/class-frontend.php:420
+#, php-format
+msgid "%1$d perfect days · %2$d%% completion rate"
+msgstr ""
+
+#: public/class-frontend.php:462
+msgid "✅ Link copied!"
+msgstr ""
+
+#: public/class-frontend.php:462
+msgid "Press Ctrl+C to copy the link."
+msgstr ""
+
+#: public/class-frontend.php:463
+msgid "Share my progress"
+msgstr ""
+
+#: public/class-frontend.php:464
+msgid "Share…"
+msgstr ""
+
+#. translators: %s: network name
+#: public/class-frontend.php:475
+#, php-format
+msgid "Share on %s (opens in a new tab)"
+msgstr ""
+
+#: public/class-frontend.php:597 public/class-frontend.php:916
+msgid "✅ Done"
+msgstr ""
+
+#: public/class-frontend.php:598
+msgid "⏳ Pending"
+msgstr ""
+
+#: public/class-frontend.php:599
+msgid "📅 Upcoming"
+msgstr ""
+
+#: public/class-frontend.php:600
+msgid "Skipped"
+msgstr ""
+
+#: public/class-frontend.php:601
+msgid "❌ Not done"
+msgstr ""
+
+#. translators: 1: doubled target, e.g. "60 minutes", 2: day number
+#: public/class-frontend.php:624
+#, php-format
+msgid "Target doubled to %1$s on Day %2$d"
+msgstr ""
+
+#: public/class-frontend.php:632
+msgid "Penalty"
+msgstr ""
+
+#. translators: %d: days until the challenge starts
+#: public/class-frontend.php:697 admin/js/app.js:143
+#, javascript-format, php-format
+msgid "Starts in %d day"
+msgid_plural "Starts in %d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: public/class-frontend.php:699 admin/js/app.js:144
+msgid "Challenge complete! 🎉"
+msgstr ""
+
+#. translators: 1: current day, 2: total days
+#: public/class-frontend.php:702 admin/js/app.js:145
+#, javascript-format, php-format
+msgid "Day %1$s of %2$s"
+msgstr ""
+
+#: public/class-frontend.php:723
+msgid "⚠️ Shown only to logged-in users: the interactive part of this widget has not started. Exclude the 100 Days Challenge script from your cache / optimization plugin (minify, combine, delay JavaScript)."
+msgstr ""
+
+#: public/class-frontend.php:727 admin/js/app.js:163 admin/js/app.js:208
+msgid "Challenge progress"
+msgstr ""
+
+#. translators: %d: percent
+#: public/class-frontend.php:729
+msgid "complete"
+msgstr ""
+
+#. translators: 1: goals done today, 2: goals planned today
+#: public/class-frontend.php:743
+#, php-format
+msgid "Today: ✅ %1$d of %2$d goals done"
+msgstr ""
+
+#. translators: %d: number of days
+#: public/class-frontend.php:752 admin/js/app.js:761
+msgid "Best streak"
+msgstr ""
+
+#: public/class-frontend.php:752
+#, php-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: public/class-frontend.php:753
+msgid "Perfect days"
+msgstr ""
+
+#: public/class-frontend.php:754
+msgid "Completion rate"
+msgstr ""
+
+#. translators: 1: number of pending penalties, 2: number of completed penalties
+#: public/class-frontend.php:803
+#, php-format
+msgid "%1$d pending · %2$d completed"
+msgstr ""
+
+#. translators: 1: day number, 2: date
+#: public/class-frontend.php:808
+#, php-format
+msgid "Missed on Day %1$d (%2$s)"
+msgstr ""
+
+#. translators: %d: number of older penalties not listed
+#: public/class-frontend.php:814
+#, php-format
+msgid "+ %d earlier"
+msgstr ""
+
+#: public/class-frontend.php:830 public/class-frontend.php:926
+#: admin/js/app.js:230 admin/js/app.js:244 admin/js/app.js:311
+#: admin/js/app.js:332 admin/js/app.js:677
+msgid "Done"
+msgstr ""
+
+#: public/class-frontend.php:831 public/class-frontend.php:926
+#: admin/js/app.js:230 admin/js/app.js:245 admin/js/app.js:311
+#: admin/js/app.js:332 admin/js/app.js:677
+msgid "Missed"
+msgstr ""
+
+#: public/class-frontend.php:832 admin/js/app.js:311
+msgid "Some goals done"
+msgstr ""
+
+#: public/class-frontend.php:833 admin/js/app.js:311 admin/js/app.js:332
+msgid "Not recorded"
+msgstr ""
+
+#: public/class-frontend.php:834 admin/js/app.js:311
+msgid "Today — not done yet"
+msgstr ""
+
+#: public/class-frontend.php:835 public/class-frontend.php:936
+#: admin/js/app.js:311 admin/js/app.js:332 admin/js/app.js:352
+msgid "Coming up"
+msgstr ""
+
+#: public/class-frontend.php:836 admin/js/app.js:311
+msgid "No goals"
+msgstr ""
+
+#. translators: %s: penalty rule, e.g. "20 push-ups"
+#: public/class-frontend.php:877
+#, php-format
+msgid "Penalty: %s"
+msgstr ""
+
+#. translators: %s: penalty rule, e.g. "Target doubled to 60 minutes on Day 11"
+#: public/class-frontend.php:881
+#, php-format
+msgid "Penalty applies: %s"
+msgstr ""
+
+#. translators: 1: day number, 2: date, 3: status
+#: public/class-frontend.php:896
+#, php-format
+msgid "Day %1$d, %2$s: %3$s"
+msgstr ""
+
+#. translators: %d: day number
+#: public/class-frontend.php:904 public/class-frontend.php:936
+#: admin/js/app.js:678
+#, javascript-format, php-format
+msgid "Day %d"
+msgstr ""
+
+#: public/class-frontend.php:905 admin/js/app.js:689
+msgid "Close"
+msgstr ""
+
+#: public/class-frontend.php:917
+msgid "❌ Missed"
+msgstr ""
+
+#: public/class-frontend.php:918
+msgid "⏳ Not done yet"
+msgstr ""
+
+#: public/class-frontend.php:919
+msgid "⏳ Not recorded"
+msgstr ""
+
+#. translators: %d: total number of days in the challenge
+#: public/class-frontend.php:923
+#, php-format
+msgid "The %d days"
+msgstr ""
+
+#: public/class-frontend.php:925
+msgid "Hover or tap a day to see its update."
+msgstr ""
+
+#: public/class-frontend.php:926 admin/js/app.js:332
+msgid "Some done"
+msgstr ""
+
+#: public/class-frontend.php:933
+msgid "Journey"
+msgstr ""
+
+#: public/class-frontend.php:936 admin/js/app.js:352
+msgid "✓ Reached"
+msgstr ""
+
+#. translators: %s: date
+#: public/class-frontend.php:945
+#, php-format
+msgid "Updated %s"
+msgstr ""
+
+#: admin/js/app.js:63 admin/js/app.js:592
+msgid "Weekdays"
+msgstr ""
+
+#: admin/js/app.js:65 admin/js/app.js:592
+msgid "Every day"
+msgstr ""
+
+#: admin/js/app.js:72
+msgid "+ Add Goal"
+msgstr ""
+
+#: admin/js/app.js:82
+msgid "Main menu"
+msgstr ""
+
+#: admin/js/app.js:151
+msgid "New goals wait here for their first check-in."
+msgstr ""
+
+#: admin/js/app.js:152
+msgid "Started"
+msgstr ""
+
+#: admin/js/app.js:152
+msgid "You are on your way."
+msgstr ""
+
+#: admin/js/app.js:153
+msgid "Halfway"
+msgstr ""
+
+#: admin/js/app.js:153
+msgid "You passed the middle!"
+msgstr ""
+
+#: admin/js/app.js:154
+msgid "Almost There"
+msgstr ""
+
+#: admin/js/app.js:154
+msgid "The finish line is close."
+msgstr ""
+
+#: admin/js/app.js:155
+msgid "Finished"
+msgstr ""
+
+#: admin/js/app.js:155
+msgid "You completed these!"
+msgstr ""
+
+#: admin/js/app.js:164
+msgid "Complete"
+msgstr ""
+
+#: admin/js/app.js:167 admin/js/app.js:379 admin/js/app.js:411
+msgid "Show on my website"
+msgstr ""
+
+#: admin/js/app.js:170 admin/js/app.js:199 admin/js/app.js:284
+msgid "No goals yet"
+msgstr ""
+
+#: admin/js/app.js:170 admin/js/app.js:199 admin/js/app.js:284
+msgid "Your 100-day journey starts with one small goal."
+msgstr ""
+
+#: admin/js/app.js:170 admin/js/app.js:199 admin/js/app.js:284
+msgid "+ Add Your First Goal"
+msgstr ""
+
+#: admin/js/app.js:176
+msgid "Nothing here yet"
+msgstr ""
+
+#: admin/js/app.js:185
+msgid "Start your streak today"
+msgstr ""
+
+#: admin/js/app.js:186
+#, javascript-format
+msgid "Day %1$s / %2$s"
+msgstr ""
+
+#: admin/js/app.js:187 admin/js/app.js:302
+msgid "done"
+msgstr ""
+
+#: admin/js/app.js:187 admin/js/app.js:302
+msgid "missed"
+msgstr ""
+
+#: admin/js/app.js:187 admin/js/app.js:302
+msgid "to go"
+msgstr ""
+
+#: admin/js/app.js:188
+msgid "Open Challenge"
+msgstr ""
+
+#: admin/js/app.js:196
+msgid "Your challenge has not started yet"
+msgstr ""
+
+#: admin/js/app.js:196
+#, javascript-format
+msgid "It starts on %s. Get your goals ready!"
+msgstr ""
+
+#: admin/js/app.js:203
+#, javascript-format
+msgid "Good morning, %s! ☀️"
+msgstr ""
+
+#: admin/js/app.js:203
+#, javascript-format
+msgid "Good afternoon, %s! 🌤️"
+msgstr ""
+
+#: admin/js/app.js:203
+#, javascript-format
+msgid "Good evening, %s! 🌙"
+msgstr ""
+
+#: admin/js/app.js:207
+#, javascript-format
+msgid "DAY %1$s OF %2$s"
+msgstr ""
+
+#: admin/js/app.js:209
+#, javascript-format
+msgid "%d goal today"
+msgid_plural "%d goals today"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/js/app.js:210
+msgid "Day before"
+msgstr ""
+
+#: admin/js/app.js:211
+msgid "Back to today"
+msgstr ""
+
+#: admin/js/app.js:212
+msgid "Next day"
+msgstr ""
+
+#: admin/js/app.js:217
+#, javascript-format
+msgid "%d earlier day has no answer yet."
+msgid_plural "%d earlier days have no answer yet."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/js/app.js:217
+msgid "Fix it"
+msgstr ""
+
+#: admin/js/app.js:221
+#, javascript-format
+msgid "%1$s started on Day %2$d, so it is not on this day."
+msgid_plural "%1$s started later, so they are not on this day."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/js/app.js:221
+msgid "Add to this day"
+msgstr ""
+
+#: admin/js/app.js:222
+msgid "Add to all days (from Day 1)"
+msgstr ""
+
+#: admin/js/app.js:225
+msgid "A day off!"
+msgstr ""
+
+#: admin/js/app.js:225
+msgid "No goals are planned for this day."
+msgstr ""
+
+#: admin/js/app.js:230 admin/js/app.js:677
+msgid "Not done yet"
+msgstr ""
+
+#: admin/js/app.js:233
+#, javascript-format
+msgid "You did: %s"
+msgstr ""
+
+#: admin/js/app.js:238 admin/js/app.js:594
+msgid "How much?"
+msgstr ""
+
+#: admin/js/app.js:238 admin/js/app.js:275
+msgid "Save"
+msgstr ""
+
+#: admin/js/app.js:239
+msgid "Change amount"
+msgstr ""
+
+#: admin/js/app.js:243
+msgid "Doubled — you missed last time"
+msgstr ""
+
+#: admin/js/app.js:250
+msgid "I did it"
+msgstr ""
+
+#: admin/js/app.js:250
+msgid "Skip"
+msgstr ""
+
+#: admin/js/app.js:255
+msgid "DAY COMPLETE!"
+msgstr ""
+
+#: admin/js/app.js:255
+msgid "You showed up today."
+msgstr ""
+
+#: admin/js/app.js:255
+msgid "See you tomorrow! 🔥"
+msgstr ""
+
+#: admin/js/app.js:256
+msgid "Today's Score"
+msgstr ""
+
+#: admin/js/app.js:256
+#, javascript-format
+msgid "%1$d / %2$d Completed"
+msgstr ""
+
+#: admin/js/app.js:258
+msgid "How did you do today?"
+msgstr ""
+
+#: admin/js/app.js:258
+msgid "How did you do on this day?"
+msgstr ""
+
+#: admin/js/app.js:270 admin/js/app.js:273
+msgid "optional"
+msgstr ""
+
+#: admin/js/app.js:286
+msgid "Drag a goal by its handle, or use the arrows, to change the order."
+msgstr ""
+
+#: admin/js/app.js:289
+#, javascript-format
+msgid "Move %s up"
+msgstr ""
+
+#: admin/js/app.js:290
+#, javascript-format
+msgid "Move %s down"
+msgstr ""
+
+#: admin/js/app.js:291
+msgid "Open"
+msgstr ""
+
+#: admin/js/app.js:292 admin/js/app.js:303
+msgid "Edit"
+msgstr ""
+
+#: admin/js/app.js:304 admin/js/app.js:324
+msgid "Your days"
+msgstr ""
+
+#: admin/js/app.js:326
+#, javascript-format
+msgid "Day %1$s, %2$s: %3$s"
+msgstr ""
+
+#: admin/js/app.js:339
+#, javascript-format
+msgid "%d Day Challenge"
+msgid_plural "%d Day Challenge"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/js/app.js:339
+msgid "Days completed"
+msgstr ""
+
+#: admin/js/app.js:340
+#, javascript-format
+msgid "%1$d / %2$d Days"
+msgstr ""
+
+#: admin/js/app.js:340
+msgid "with every goal done"
+msgstr ""
+
+#: admin/js/app.js:341
+msgid "Current Streak"
+msgstr ""
+
+#: admin/js/app.js:341 admin/js/app.js:342 admin/js/app.js:761
+#, javascript-format
+msgid "%d Day"
+msgid_plural "%d Days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/js/app.js:342
+msgid "Best Streak"
+msgstr ""
+
+#: admin/js/app.js:343
+msgid "Completion Rate"
+msgstr ""
+
+#: admin/js/app.js:344
+msgid "Days left"
+msgstr ""
+
+#: admin/js/app.js:345
+msgid "A day counts when every goal is ✅ Done."
+msgstr ""
+
+#: admin/js/app.js:346
+msgid "Your journey starts today."
+msgstr ""
+
+#: admin/js/app.js:346
+msgid "Complete your first goal and your progress will appear here."
+msgstr ""
+
+#: admin/js/app.js:346
+msgid "Go to Today"
+msgstr ""
+
+#: admin/js/app.js:347
+msgid "Your goals"
+msgstr ""
+
+#: admin/js/app.js:350
+#, javascript-format
+msgid "YOUR %d DAYS"
+msgstr ""
+
+#: admin/js/app.js:351
+msgid "Your journey"
+msgstr ""
+
+#: admin/js/app.js:352
+#, javascript-format
+msgid "DAY %d"
+msgstr ""
+
+#: admin/js/app.js:359
+#, javascript-format
+msgid "%1$d of %2$d earned"
+msgstr ""
+
+#: admin/js/app.js:360
+msgid "🏆 Earned"
+msgstr ""
+
+#: admin/js/app.js:360
+msgid "🔒 Locked"
+msgstr ""
+
+#: admin/js/app.js:374
+msgid "Error log (for administrators)"
+msgstr ""
+
+#: admin/js/app.js:374
+msgid "Show log"
+msgstr ""
+
+#: admin/js/app.js:374
+msgid "Clear log"
+msgstr ""
+
+#: admin/js/app.js:375
+msgid "The log is empty."
+msgstr ""
+
+#: admin/js/app.js:376
+msgid "Delete all plugin data when the plugin is deleted"
+msgstr ""
+
+#: admin/js/app.js:379
+msgid "Jump to"
+msgstr ""
+
+#: admin/js/app.js:379 admin/js/app.js:380
+msgid "General"
+msgstr ""
+
+#: admin/js/app.js:379 admin/js/app.js:384
+msgid "Appearance"
+msgstr ""
+
+#: admin/js/app.js:379 admin/js/app.js:386
+msgid "Notifications"
+msgstr ""
+
+#: admin/js/app.js:380
+msgid "Challenge name"
+msgstr ""
+
+#: admin/js/app.js:383 admin/js/app.js:446
+msgid "Save changes"
+msgstr ""
+
+#: admin/js/app.js:384
+msgid "Look"
+msgstr ""
+
+#: admin/js/app.js:384
+msgid "Light"
+msgstr ""
+
+#: admin/js/app.js:384
+msgid "Dark"
+msgstr ""
+
+#: admin/js/app.js:385
+msgid "Spacing"
+msgstr ""
+
+#: admin/js/app.js:385
+msgid "Comfortable"
+msgstr ""
+
+#: admin/js/app.js:385
+msgid "Compact"
+msgstr ""
+
+#: admin/js/app.js:386
+msgid "Send me a daily reminder by e-mail"
+msgstr ""
+
+#: admin/js/app.js:387
+msgid "Reminder time"
+msgstr ""
+
+#: admin/js/app.js:388
+msgid "Remind me to keep my streak alive"
+msgstr ""
+
+#: admin/js/app.js:388
+msgid "Celebrate milestones"
+msgstr ""
+
+#: admin/js/app.js:390
+msgid "Advanced"
+msgstr ""
+
+#: admin/js/app.js:391
+msgid "Delete this challenge"
+msgstr ""
+
+#: admin/js/app.js:391
+msgid "This removes all your goals and your progress history."
+msgstr ""
+
+#: admin/js/app.js:391 admin/js/app.js:893
+msgid "Delete Challenge"
+msgstr ""
+
+#: admin/js/app.js:413 admin/js/app.js:1089
+msgid "Try again"
+msgstr ""
+
+#: admin/js/app.js:417
+msgid "Loading…"
+msgstr ""
+
+#: admin/js/app.js:422
+msgid "Today's progress"
+msgstr ""
+
+#: admin/js/app.js:422
+msgid "Best streak and completion rate"
+msgstr ""
+
+#: admin/js/app.js:422
+msgid "Goals and how each is going"
+msgstr ""
+
+#: admin/js/app.js:423
+msgid "Penalties and consequences"
+msgstr ""
+
+#: admin/js/app.js:423
+msgid "The 100-day grid"
+msgstr ""
+
+#: admin/js/app.js:423
+msgid "Journey timeline"
+msgstr ""
+
+#: admin/js/app.js:425
+msgid "Let visitors follow your challenge. Nothing is shared until you turn this on."
+msgstr ""
+
+#: admin/js/app.js:426
+msgid "Show my challenge on my website"
+msgstr ""
+
+#: admin/js/app.js:428
+msgid "How do you want to show it?"
+msgstr ""
+
+#: admin/js/app.js:428
+msgid "On a page I choose"
+msgstr ""
+
+#: admin/js/app.js:428
+msgid "With a shortcode"
+msgstr ""
+
+#: admin/js/app.js:429
+msgid "Which page?"
+msgstr ""
+
+#: admin/js/app.js:429
+msgid "— Choose a page —"
+msgstr ""
+
+#: admin/js/app.js:431
+msgid "Where on the page?"
+msgstr ""
+
+#: admin/js/app.js:432
+msgid "Below the page content"
+msgstr ""
+
+#: admin/js/app.js:432
+msgid "Above the page content"
+msgstr ""
+
+#: admin/js/app.js:432
+msgid "Instead of the page content"
+msgstr ""
+
+#: admin/js/app.js:433
+msgid "Need a new page? Create one"
+msgstr ""
+
+#: admin/js/app.js:433
+msgid "View the page"
+msgstr ""
+
+#: admin/js/app.js:434
+msgid "Copy this shortcode and paste it into any page or post:"
+msgstr ""
+
+#: admin/js/app.js:434
+msgid "Copy"
+msgstr ""
+
+#: admin/js/app.js:435
+msgid "Optional: show only some parts, e.g."
+msgstr ""
+
+#: admin/js/app.js:436
+msgid "What should visitors see?"
+msgstr ""
+
+#: admin/js/app.js:436
+msgid "Your challenge name, the day and your streak are always shown. Penalties need Goals, and are hidden when \"Hide missed days\" is on."
+msgstr ""
+
+#: admin/js/app.js:438
+msgid "Show details like Gym or the book name"
+msgstr ""
+
+#: admin/js/app.js:439
+msgid "Hide missed days (only show wins)"
+msgstr ""
+
+#: admin/js/app.js:440
+msgid "Share buttons"
+msgstr ""
+
+#: admin/js/app.js:440
+msgid "Let visitors share my progress (shown under the grid)"
+msgstr ""
+
+#: admin/js/app.js:441
+msgid "Which buttons?"
+msgstr ""
+
+#: admin/js/app.js:443
+msgid "Hashtags (optional)"
+msgstr ""
+
+#: admin/js/app.js:444
+#, javascript-format
+msgid "The message is written for you: challenge name, day, % complete and streak. Facebook and LinkedIn show a preview card from your page; they refresh it only now and then."
+msgstr ""
+
+#: admin/js/app.js:445
+msgid "Who can see it?"
+msgstr ""
+
+#: admin/js/app.js:445
+msgid "Everyone"
+msgstr ""
+
+#: admin/js/app.js:445
+msgid "Only logged-in users"
+msgstr ""
+
+#: admin/js/app.js:467 admin/js/app.js:847
+msgid "Saved"
+msgstr ""
+
+#: admin/js/app.js:473
+msgid "Faith"
+msgstr ""
+
+#: admin/js/app.js:473
+msgid "Pray Fajr on time"
+msgstr ""
+
+#: admin/js/app.js:473
+msgid "Fitness"
+msgstr ""
+
+#: admin/js/app.js:473
+msgid "Exercise 30 minutes"
+msgstr ""
+
+#: admin/js/app.js:474
+msgid "Reading"
+msgstr ""
+
+#: admin/js/app.js:474
+msgid "Read 15 minutes"
+msgstr ""
+
+#: admin/js/app.js:474
+msgid "Learning"
+msgstr ""
+
+#: admin/js/app.js:474
+msgid "Learn something new"
+msgstr ""
+
+#: admin/js/app.js:475
+msgid "Career"
+msgstr ""
+
+#: admin/js/app.js:475
+msgid "Work on my career goal"
+msgstr ""
+
+#: admin/js/app.js:475
+msgid "Content"
+msgstr ""
+
+#: admin/js/app.js:475
+msgid "Create one piece of content"
+msgstr ""
+
+#: admin/js/app.js:476
+msgid "Mindset"
+msgstr ""
+
+#: admin/js/app.js:476
+msgid "Write in my journal"
+msgstr ""
+
+#: admin/js/app.js:476
+msgid "Other"
+msgstr ""
+
+#: admin/js/app.js:476
+msgid "Do something good for myself"
+msgstr ""
+
+#: admin/js/app.js:486
+#, javascript-format
+msgid "Step %1$d of %2$d"
+msgstr ""
+
+#: admin/js/app.js:487
+msgid "Back"
+msgstr ""
+
+#: admin/js/app.js:492
+msgid "Welcome to Your 100 Days Challenge!"
+msgstr ""
+
+#: admin/js/app.js:492
+msgid "Let's build your challenge in 3 easy steps."
+msgstr ""
+
+#: admin/js/app.js:492
+msgid "Let's Start →"
+msgstr ""
+
+#: admin/js/app.js:494
+msgid "What is your challenge called?"
+msgstr ""
+
+#: admin/js/app.js:494 admin/js/app.js:496 admin/js/app.js:499
+#: admin/js/app.js:772
+msgid "Continue →"
+msgstr ""
+
+#: admin/js/app.js:496
+msgid "When does your challenge start?"
+msgstr ""
+
+#: admin/js/app.js:498
+msgid "What do you want to improve?"
+msgstr ""
+
+#: admin/js/app.js:498
+msgid "Choose one or more:"
+msgstr ""
+
+#: admin/js/app.js:503
+msgid "Great!"
+msgstr ""
+
+#: admin/js/app.js:503
+msgid "Let's add your first goal. What do you want to do every day?"
+msgstr ""
+
+#: admin/js/app.js:503
+msgid "Creating…"
+msgstr ""
+
+#: admin/js/app.js:503 admin/js/app.js:600
+msgid "Create Goal"
+msgstr ""
+
+#: admin/js/app.js:529 admin/js/app.js:600
+msgid "Cancel"
+msgstr ""
+
+#: admin/js/app.js:537
+msgid "Undo"
+msgstr ""
+
+#: admin/js/app.js:558
+msgid "Just ✅ Yes / ❌ No"
+msgstr ""
+
+#: admin/js/app.js:558
+msgid "minutes"
+msgstr ""
+
+#: admin/js/app.js:558
+msgid "hours"
+msgstr ""
+
+#: admin/js/app.js:559
+msgid "pages"
+msgstr ""
+
+#: admin/js/app.js:559
+msgid "times"
+msgstr ""
+
+#: admin/js/app.js:559
+msgid "glasses"
+msgstr ""
+
+#: admin/js/app.js:560
+msgid "km"
+msgstr ""
+
+#: admin/js/app.js:560
+msgid "Something else…"
+msgstr ""
+
+#: admin/js/app.js:576
+msgid "Start counting from:"
+msgstr ""
+
+#: admin/js/app.js:577
+msgid "Day 1 — I will fill in past days"
+msgstr ""
+
+#: admin/js/app.js:578
+#, javascript-format
+msgid "Day %d (as it is now)"
+msgstr ""
+
+#: admin/js/app.js:578
+#, javascript-format
+msgid "Today (Day %d)"
+msgstr ""
+
+#: admin/js/app.js:581
+msgid "Add details when I finish? (optional)"
+msgstr ""
+
+#: admin/js/app.js:582
+msgid "No"
+msgstr ""
+
+#: admin/js/app.js:582
+msgid "Pick from choices"
+msgstr ""
+
+#: admin/js/app.js:582
+msgid "Type a note"
+msgstr ""
+
+#: admin/js/app.js:583
+msgid "Question to ask"
+msgstr ""
+
+#: admin/js/app.js:584
+msgid "Choices (separate with commas)"
+msgstr ""
+
+#: admin/js/app.js:584 admin/js/app.js:622
+msgid "Home workout, Gym"
+msgstr ""
+
+#: admin/js/app.js:585
+msgid "Examples: Exercise → Home workout or Gym. Reading → the book name."
+msgstr ""
+
+#: admin/js/app.js:587
+msgid "Edit Goal"
+msgstr ""
+
+#: admin/js/app.js:587
+msgid "New Goal"
+msgstr ""
+
+#: admin/js/app.js:589
+msgid "What do you want to achieve?"
+msgstr ""
+
+#: admin/js/app.js:589
+msgid "Exercise every day"
+msgstr ""
+
+#: admin/js/app.js:591
+msgid "Choose an icon:"
+msgstr ""
+
+#: admin/js/app.js:592
+msgid "How often?"
+msgstr ""
+
+#: admin/js/app.js:592
+msgid "Custom"
+msgstr ""
+
+#: admin/js/app.js:594
+msgid "Target:"
+msgstr ""
+
+#: admin/js/app.js:595
+msgid "Unit"
+msgstr ""
+
+#: admin/js/app.js:596
+msgid "What do you count? (e.g. laps)"
+msgstr ""
+
+#: admin/js/app.js:596
+msgid "Custom unit"
+msgstr ""
+
+#: admin/js/app.js:597
+msgid "If I miss this goal… (optional)"
+msgstr ""
+
+#: admin/js/app.js:597
+msgid "Do nothing"
+msgstr ""
+
+#: admin/js/app.js:598
+msgid "Add extra work tomorrow"
+msgstr ""
+
+#: admin/js/app.js:598
+msgid "Add a penalty"
+msgstr ""
+
+#: admin/js/app.js:598
+msgid "Custom consequence"
+msgstr ""
+
+#: admin/js/app.js:599
+msgid "What will you do?"
+msgstr ""
+
+#: admin/js/app.js:599
+msgid "Consequence"
+msgstr ""
+
+#: admin/js/app.js:600
+msgid "Save Goal"
+msgstr ""
+
+#: admin/js/app.js:601
+msgid "Delete this goal"
+msgstr ""
+
+#: admin/js/app.js:622
+msgid "Where?"
+msgstr ""
+
+#: admin/js/app.js:623
+msgid "Book name"
+msgstr ""
+
+#: admin/js/app.js:651
+msgid "✅ Goal saved!"
+msgstr ""
+
+#: admin/js/app.js:651
+msgid "Goal created!"
+msgstr ""
+
+#: admin/js/app.js:685
+msgid "No goals on this day."
+msgstr ""
+
+#: admin/js/app.js:687
+msgid "This day has not come yet. 🌱"
+msgstr ""
+
+#: admin/js/app.js:690
+msgid "View Details →"
+msgstr ""
+
+#: admin/js/app.js:748
+msgid "Tomorrow:"
+msgstr ""
+
+#: admin/js/app.js:748
+#, javascript-format
+msgid "Day %d:"
+msgstr ""
+
+#: admin/js/app.js:750
+msgid "Missed Goal"
+msgstr ""
+
+#: admin/js/app.js:750
+#, javascript-format
+msgid "You missed %s."
+msgstr ""
+
+#: admin/js/app.js:751
+msgid "Your rule says:"
+msgstr ""
+
+#: admin/js/app.js:753
+msgid "Undo — I did not miss it"
+msgstr ""
+
+#: admin/js/app.js:753
+msgid "Got It"
+msgstr ""
+
+#: admin/js/app.js:760
+msgid "YOU DID IT!"
+msgstr ""
+
+#: admin/js/app.js:760
+#, javascript-format
+msgid "%d DAYS COMPLETE!"
+msgstr ""
+
+#: admin/js/app.js:760
+msgid "You started."
+msgstr ""
+
+#: admin/js/app.js:760
+msgid "You showed up."
+msgstr ""
+
+#: admin/js/app.js:760
+msgid "You finished."
+msgstr ""
+
+#: admin/js/app.js:761
+msgid "Completion"
+msgstr ""
+
+#: admin/js/app.js:761
+msgid "Successful days"
+msgstr ""
+
+#: admin/js/app.js:762
+msgid "View My Journey"
+msgstr ""
+
+#: admin/js/app.js:765
+#, javascript-format
+msgid "DAY %d!"
+msgstr ""
+
+#: admin/js/app.js:765
+msgid "KEEP GOING!"
+msgstr ""
+
+#: admin/js/app.js:765
+#, javascript-format
+msgid "You've been at it for %d days. Don't stop now. 🔥"
+msgstr ""
+
+#: admin/js/app.js:766
+msgid "YOU STARTED!"
+msgstr ""
+
+#: admin/js/app.js:766
+msgid "The first day is the hardest. You did it!"
+msgstr ""
+
+#: admin/js/app.js:767
+msgid "ONE WEEK!"
+msgstr ""
+
+#: admin/js/app.js:767
+msgid "A whole week of showing up. Habits are forming."
+msgstr ""
+
+#: admin/js/app.js:768
+msgid "A QUARTER DONE!"
+msgstr ""
+
+#: admin/js/app.js:769
+msgid "HALFWAY THERE!"
+msgstr ""
+
+#: admin/js/app.js:770
+msgid "ALMOST THERE!"
+msgstr ""
+
+#: admin/js/app.js:770
+msgid "The finish line is in sight. Keep showing up!"
+msgstr ""
+
+#: admin/js/app.js:771
+msgid "FINAL STRETCH!"
+msgstr ""
+
+#: admin/js/app.js:771
+msgid "Only a few days left. You can do this!"
+msgstr ""
+
+#: admin/js/app.js:814
+msgid "Undone."
+msgstr ""
+
+#: admin/js/app.js:819 admin/js/app.js:821
+msgid "AMAZING!"
+msgstr ""
+
+#: admin/js/app.js:819
+msgid "Day complete!"
+msgstr ""
+
+#: admin/js/app.js:819
+#, javascript-format
+msgid "🔥 Your streak is now %d day!"
+msgid_plural "🔥 Your streak is now %d days!"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/js/app.js:821
+msgid "You completed your goal!"
+msgstr ""
+
+#: admin/js/app.js:825
+msgid "Goal marked as missed."
+msgstr ""
+
+#: admin/js/app.js:827
+msgid "Back to \"Not done yet\"."
+msgstr ""
+
+#: admin/js/app.js:889
+msgid "Delete this goal?"
+msgstr ""
+
+#: admin/js/app.js:889
+msgid "This will remove its progress history."
+msgstr ""
+
+#: admin/js/app.js:889
+msgid "Delete Goal"
+msgstr ""
+
+#: admin/js/app.js:891
+msgid "Goal deleted."
+msgstr ""
+
+#: admin/js/app.js:893
+msgid "Delete this challenge?"
+msgstr ""
+
+#: admin/js/app.js:893
+msgid "This will remove your progress history."
+msgstr ""
+
+#: admin/js/app.js:905
+#, javascript-format
+msgid "Your goals now count from Day %d."
+msgstr ""
+
+#: admin/js/app.js:910
+msgid "Copied!"
+msgstr ""
+
+#: admin/js/app.js:924
+msgid "Please tell us what you want to do every day."
+msgstr ""
+
+#: admin/js/app.js:929
+msgid "Your challenge is ready. Let’s go!"
+msgstr ""
+
+#: admin/js/app.js:947 admin/js/app.js:977
+msgid "✅ Saved"
+msgstr ""
+
+#: admin/js/app.js:975
+msgid "Please check the name, the start date and a duration between 7 and 365 days."
+msgstr ""
+
+#: admin/js/app.js:1089
+msgid "Something went wrong."
+msgstr ""
+
+#: admin/js/app.js:1089
+msgid "Please try again."
+msgstr ""
