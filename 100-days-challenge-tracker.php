@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       100 Days Challenge Tracker
  * Description:       Track daily goals, habits and streaks in a 100-day challenge, with a public progress page and share buttons.
- * Version:           1.0.1
+ * Version:           1.0.2
  * Requires at least: 6.2
  * Requires PHP:      7.4
  * Author:            Owadud Bhuiyan

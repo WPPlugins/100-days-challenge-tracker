@@ -2,9 +2,9 @@
 Contributors: owadud655
 Tags: habit-tracker, goal-tracker, challenge, streak, progress
 Requires at least: 6.2
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -96,6 +96,9 @@ No. They are plain links. A social network only receives information when a visi
 
 == Changelog ==
 
+= 1.0.2 =
+* Tested with WordPress 7.2.
+
 = 1.0.1 =
 * The public page can now show penalties and consequences (optional).
 
@@ -103,6 +106,9 @@ No. They are plain links. A social network only receives information when a visi
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.0.2 =
+Tested with WordPress 7.2. No other changes.
 
 = 1.0.1 =
 Penalties can now be shown on the public page. Sites that already show goals get this part switched on; you can turn it off in the settings.
